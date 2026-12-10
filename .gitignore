@@ -1,0 +1,6 @@
+.claude/
+.env
+wp-config.php
+*.sql
+*.zip
+*.log
